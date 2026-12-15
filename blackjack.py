@@ -29,16 +29,13 @@ CARD_VALUES = {
 # ============================================================
 
 def create_deck():
-    """建立 52 張撲克牌並使用 Fisher-Yates 演算法洗牌。"""
+    """建立 52 張撲克牌並使用內建 random.shuffle 洗牌。"""
     deck = []  # 使用 List（串列）儲存牌堆，方便後續 pop() 抽牌
     for suit in SUITS:
         for rank in RANKS:
             deck.append((suit, rank))  # 每張牌以 (花色, 牌面) 元組表示
 
-    # 由後往前隨機挑一張牌進行交換（利用 Python 變數交換語法）
-    for i in range(len(deck) - 1, 0, -1):
-        j = random.randint(0, i)
-        deck[i], deck[j] = deck[j], deck[i]
+    random.shuffle(deck)  # 直接就地（in-place）打亂牌堆順序
     return deck
 
 
