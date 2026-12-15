@@ -14,19 +14,6 @@
 - Python **3.10** 或以上版本（程式中使用 `match...case` 語法）
 - 無需安裝額外第三方套件（僅使用內建 `random` 模組）
 
-## 快速開始
-
-1. 下載或複製本專案：
-   ```bash
-   git clone https://github.com/<你的帳號>/<專案名稱>.git
-   cd <專案名稱>
-   ```
-
-2. 執行主程式：
-   ```bash
-   python message.py
-   ```
-   *(若你已將檔案重新命名為 `blackjack.py`，請改執行 `python blackjack.py`)*
 
 ## 程式架構
 
