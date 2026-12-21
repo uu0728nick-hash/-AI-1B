@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36667316/README.md)
 # 21點（Blackjack）對戰系統
 
 一個使用 Python 開發的終端機版 21 點（Blackjack）遊戲，具備完整的下注、加倍、戰績統計與報表匯出功能。
